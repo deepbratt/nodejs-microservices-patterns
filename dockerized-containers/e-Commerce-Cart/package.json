@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start:local": "node init &&  . ./env.sh && NODE_ENV=local nodemon app/server.js ",
+    "start:local": "node init && . ./env.sh && NODE_ENV=local nodemon app/server.js ",
     "create:local": ". ./env.sh && NODE_ENV=local ./node_modules/.bin/sequelize db:create",
     "migrate:local": ". ./env.sh && NODE_ENV=local ./node_modules/.bin/sequelize db:migrate",
     "seed:local": " . ./env.sh && NODE_ENV=local ./node_modules/.bin/sequelize db:migrate --migrations-path seeders",
